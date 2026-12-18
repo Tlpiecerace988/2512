@@ -58,9 +58,9 @@ for (let i = 1; i <= 9; i++) {
 }
 
 const sweetMessages = [
-  "Giáng sinh này, điều tuyệt vời nhất là bank chị 5 củ! ✨",
-  "💐 ",
-  "💐",
+  "Giáng sinh này, tuyệt nhất khi có cậu! ✨",
+  "Vẻ đẹp này có nét trốn thuế",
+  "Cậu xinh lắm nên đừng hay khóc nữa nhá",
   "Vui vẻ nhiều hơn mỗi ngày, Giáng sinh an lành nhé! 🎄",
   "Chúc người đẹp giáng sinh an lành nhé. 🥰",
 ];
